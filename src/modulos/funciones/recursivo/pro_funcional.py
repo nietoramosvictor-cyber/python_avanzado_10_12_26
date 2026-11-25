@@ -22,3 +22,12 @@ numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 pares = list(filter(lambda n: n % 2 == 0, numeros))
 nueva_num = list(map(lambda n: n * 10, pares))
 print(f"los numeros pares multiplicados por 10 son: {nueva_num}")
+num:list[int]=[2,3,4,6,7,9,11,12,15,17,18]
+#numeros_pares:list[int]=list(filter(lambda n:n%2==0,num))
+#numeros_pares:list[int]=filter(lambda n:n%2==0,num)
+#print(numeros_pares)
+#por_diez:list[int]=list(map(lambda n:n*10,numeros_pares))
+#por_diez:list[int]=list(map(lambda n:n*10,filter(lambda n:n%2==0,num)))
+#print(por_diez)
+print([n*10 for n in num if n%2==0])
+#refactorizacion: es una tecnica para mejorar o hacer mas optimo el codigo

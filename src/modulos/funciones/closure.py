@@ -13,7 +13,6 @@ def multiplicador(factor: int | float):
     def multiplicar(numero: int | float):
         return factor * numero
     return multiplicar
-
 por2 = multiplicador(2)
 print(por2(10))
 por5 = multiplicador(5)
